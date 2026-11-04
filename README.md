@@ -4,7 +4,6 @@
 
 EventSpot is a community-driven event discovery platform. Users find events happening near them and list the ones they know about, giving visibility to the small, free, and niche events that ticketing sites usually miss.
 
-**Live demo:** [event-spot-nine.vercel.app](https://event-spot-nine.vercel.app)
 
 ## Why
 
@@ -52,10 +51,6 @@ yarn dev
 ```
 
 Add a `.env` file with your Firebase and MongoDB settings before running. <!-- TODO: list the exact variable names your code reads -->
-
-## Screenshots
-
-<!-- TODO: add screenshots of the home, search, and create-event pages, e.g. ![Home](docs/home.png) -->
 
 ## Author
 
