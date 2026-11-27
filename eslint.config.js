@@ -30,4 +30,10 @@ export default [
       ],
     },
   },
+  {
+    // The API runs on Node.
+    files: ['server/**/*.js', 'api/**/*.js', 'tests/**/*.js'],
+    languageOptions: { globals: globals.node },
+    rules: { 'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]', ignoreRestSiblings: true }] },
+  },
 ]
